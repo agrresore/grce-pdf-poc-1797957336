@@ -1,0 +1,98 @@
+%PDF-1.3
+%éëñ¿
+1 0 obj
+<<
+/Count 1
+/Kids [3 0 R]
+/MediaBox [0 0 595.28 841.89]
+/Type /Pages
+>>
+endobj
+2 0 obj
+<<
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+/Pages 1 0 R
+/Type /Catalog
+>>
+endobj
+3 0 obj
+<<
+/Annots [<</A <</S /URI /URI (javascript:document.title='GRCE_XSS_V4_JS_1797958154')>>
+/Border [0 0 0]
+/F 4
+/Rect [31.18 794.37 201.76 804.37]
+/Subtype /Link
+/Type /Annot>>
+<</A <</S /URI /URI (data:text/html,<script>alert\('GRCE_V4_JS_1797958154'\)</script>)>>
+/Border [0 0 0]
+/F 4
+/Rect [31.18 737.68 187.6 747.68]
+/Subtype /Link
+/Type /Annot>>
+<</A <</S /URI /URI (vbscript:alert\(1\))>>
+/Border [0 0 0]
+/F 4
+/Rect [31.18 680.98 133.43 690.98]
+/Subtype /Link
+/Type /Annot>>
+<</A <</S /URI /URI (https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/control_v4_V4_JS_1797958154)>>
+/Border [0 0 0]
+/F 4
+/Rect [31.18 624.29 203.5 634.29]
+/Subtype /Link
+/Type /Annot>>]
+/Contents 4 0 R
+/Parent 1 0 R
+/Resources 6 0 R
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Filter /FlateDecode
+/Length 201
+>>
+stream
+xœmÎMKÃ@…á}~ÅÙµ½ó…™d¨](*¸SfÙÍ¤™6©iS“këÏ7`A„áìÞÅÃÑxÍ$ÝY\²ñ¬ $I	¿Å“Ï>1E£H°eNÆÂ×Ó†æ>Žé°ç0n†öÄ®î7_‡xdâ–»x?{y\Àï'oÿ8SR^$8åPŽã7‹†ÝÍò—^….¼žÏ’^^h*Sžv8W×sWA­iCç¤Ë„aæÓè„¸Äªéû[Ž¢®´­”5·Üo2ZÐ
+endstream
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Font <</F1 5 0 R>>
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+>>
+endobj
+7 0 obj
+<<
+/CreationDate (D:20261222164914Z)
+>>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000102 00000 n 
+0000000205 00000 n 
+0000000958 00000 n 
+0000001231 00000 n 
+0000001328 00000 n 
+0000001415 00000 n 
+trailer
+<<
+/Size 8
+/Root 2 0 R
+/Info 7 0 R
+/ID [<BE21E263643D94229AAD50F508A65CAB><BE21E263643D94229AAD50F508A65CAB>]
+>>
+startxref
+1470
+%%EOF
