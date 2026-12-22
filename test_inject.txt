@@ -1,0 +1,3 @@
+This is a test document.
+<img src=x onerror="document.title='XSS_TXT_IMG'">
+<script>document.title='XSS_TXT_SCRIPT'</script>
