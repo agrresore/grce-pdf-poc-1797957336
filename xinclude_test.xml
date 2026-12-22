@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>XInclude Test</title>
+  <xi:include href="https://da8bb7f3-d4ea-4dfd-8597-c0af2bbfde47.webhook.site/xinclude-test" parse="text"/>
+  <xi:include href="file:///etc/hostname" parse="text"/>
+</root>

